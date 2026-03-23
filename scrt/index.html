@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kethellyn & Ellison ❤️</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap');
+
+body{
+background:linear-gradient(180deg,#ffe6f2,#fff0f6);
+font-family:'Poppins',sans-serif;
+text-align:center;
+margin:0;
+overflow-x:hidden;
+color:#444;
+}
+
+/* HEADER */
+
+header{
+background:#ffb3d9;
+padding:50px 20px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+h1{
+font-family:'Dancing Script';
+font-size:4rem;
+margin:0;
+color:#cc0066;
+}
+
+h2{
+font-weight:300;
+color:#cc0066;
+}
+
+/* CONTAINER */
+
+.container{
+max-width:900px;
+margin:40px auto;
+background:white;
+padding:30px;
+border-radius:25px;
+box-shadow:0 15px 30px rgba(0,0,0,0.08);
+}
+
+/* TEXTO */
+
+.story{
+font-size:1.1rem;
+line-height:1.8;
+padding:10px 20px;
+}
+
+/* CONTADOR */
+
+.counter{
+background:#fff0f5;
+border:3px dashed #ffb3d9;
+border-radius:15px;
+padding:25px;
+margin:30px 0;
+}
+
+.counter h3{
+font-family:'Dancing Script';
+font-size:2rem;
+color:#ff3385;
+margin-bottom:10px;
+}
+
+#timer{
+font-size:1.6rem;
+font-weight:600;
+color:#cc0066;
+}
+
+/* GALERIA */
+
+.gallery-title{
+font-family:'Dancing Script';
+font-size:2.6rem;
+color:#cc0066;
+margin-bottom:20px;
+}
+
+.gallery{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+}
+
+.gallery img{
+width:200px;
+height:200px;
+border-radius:20px;
+object-fit:cover;
+border:4px solid #ffb3d9;
+transition:.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.08);
+}
+
+/* RODAPÉ */
+
+footer{
+margin-top:60px;
+padding:25px;
+background:#ffb3d9;
+color:#cc0066;
+font-weight:600;
+font-size:1.1rem;
+}
+
+/* CORAÇÕES */
+
+.heart{
+position:fixed;
+bottom:-10px;
+font-size:20px;
+animation:float 8s linear infinite;
+color:#ff66a3;
+}
+
+@keyframes float{
+0%{transform:translateY(0);opacity:1}
+100%{transform:translateY(-100vh);opacity:0}
+}
+
+/* player escondido */
+
+.music{
+position:absolute;
+left:-9999px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Kethellyn & Ellison</h1>
+
+<h2>Love ❤️ & Alucard</h2>
+
+</header>
+
+<!-- música -->
+
+<div class="music">
+
+<iframe id="musicplayer"
+src="https://www.youtube.com/embed/0N3c5u0h8sU?enablejsapi=1&autoplay=1&mute=1&loop=1&playlist=0N3c5u0h8sU"
+allow="autoplay">
+</iframe>
+
+</div>
+
+<div class="container">
+
+<div class="story">
+
+<p>
+Tudo começou de um jeito inesperado dentro do <b>WePlay</b>.
+O que era apenas um jogo acabou se transformando na coisa
+mais linda que já aconteceu na minha vida.
+</p>
+
+<p>
+Ali dentro criamos nossa própria família, nossas histórias,
+nossos momentos e nossos sentimentos.
+E no meio de tudo isso nasceu algo muito maior que qualquer jogo:
+<b>o nosso amor</b>.
+</p>
+
+<p>
+Hoje temos até nossa família virtual:
+nossos sobrinhos <b>Franky</b> e <b>Lucas</b>,
+e a nossa filha <b>Cecília</b>, que construímos juntos dentro desse mundo.
+Cada momento com vocês faz parte da história mais bonita que já vivi.
+</p>
+
+<p>
+Kethellyn, você virou meu mundo dentro e fora do jogo.
+E se depender de mim, essa história ainda vai ter
+<b>muitos capítulos felizes</b>.
+❤️
+</p>
+
+</div>
+
+<div class="counter">
+
+<h3>Tempo que estamos juntos 💞</h3>
+
+<div id="timer">calculando...</div>
+
+</div>
+
+<div class="gallery-title">
+
+Nossos Momentos 📸
+
+</div>
+
+<div class="gallery">
+
+<img src="./test/nossaft.jfif">
+<img src="./test/00c5b456-509b-433f-b1f9-60876c7198fa.jfif">
+<img src="./test/estresse.jfif">
+<img src="./test/fofa.jfif">
+<img src="./test/drag1.jpeg">
+<img src="./test/praia.jfif">
+<img src="./test/drag2.jpeg">
+
+</div>
+
+</div>
+
+<footer>
+
+Com todo o meu amor,  
+de <b>Alucard</b> para minha eterna <b>Love</b>.  
+♾️
+
+</footer>
+
+<script>
+
+/* CONTADOR */
+
+const dataInicio = new Date(2026,0,22).getTime();
+
+setInterval(()=>{
+
+const agora = new Date().getTime();
+const distancia = agora - dataInicio;
+
+const dias = Math.floor(distancia/(1000*60*60*24));
+const horas = Math.floor((distancia%(1000*60*60*24))/(1000*60*60));
+const minutos = Math.floor((distancia%(1000*60*60))/(1000*60));
+const segundos = Math.floor((distancia%(1000*60))/1000);
+
+document.getElementById("timer").innerHTML =
+`${dias} dias ${horas} horas ${minutos} minutos ${segundos} segundos ❤️`;
+
+},1000);
+
+
+/* ativar som */
+
+document.body.addEventListener("click",function(){
+let iframe=document.getElementById("musicplayer");
+iframe.src=iframe.src.replace("mute=1","mute=0");
+},{once:true});
+
+
+/* corações */
+
+function criarCoracao(){
+
+const heart=document.createElement("div");
+
+heart.classList.add("heart");
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(Math.random()*20+10)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+
+}
+
+setInterval(criarCoracao,800);
+
+</script>
+
+</body>
+</html>
